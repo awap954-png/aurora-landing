@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="أورورا - صفحة هبوط عصرية لعرض منتجك أو خدمتك بشكل أنيق وجذاب." />
+  <title>Aurora | صفحة هبوط عصرية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-blur bg-blur--1"></div>
+  <div class="bg-blur bg-blur--2"></div>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Aurora home">
+        <span class="brand__mark"></span>
+        <span class="brand__name">Aurora</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#features">المميزات</a>
+        <a href="#showcase">لماذا نحن</a>
+        <a href="#pricing">الباقات</a>
+        <a class="btn btn--small" href="#contact">ابدأ الآن</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <div class="hero__content reveal">
+        <p class="eyebrow">منصة حديثة لإطلاق فكرتك</p>
+        <h1>حوّل فكرتك إلى <span class="gradient-text">تجربة رقمية</span> تبهر الجميع</h1>
+        <p class="hero__text">صفحة هبوط مصممة بعناية لعرض منتجك أو خدمتك بطريقة احترافية، سريعة، ومتجاوبة على كل الأجهزة.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#contact">ابدأ مجانًا</a>
+          <a class="btn btn--ghost" href="#showcase">شاهد المميزات</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat"><strong>+120%</strong><span>تحسن في التفاعل</span></div>
+          <div class="stat"><strong>24/7</strong><span>جاهزية للعمل</span></div>
+          <div class="stat"><strong>3 أيام</strong><span>لإطلاق سريع</span></div>
+        </div>
+      </div>
+      <div class="hero__visual reveal">
+        <div class="mockup">
+          <div class="mockup__top">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="mockup__body">
+            <div class="mockup__hero-card">
+              <p class="mini-label">لوحة تحكم ذكية</p>
+              <h2>أطلق مشروعك بثقة</h2>
+              <p>تصميم نظيف + أداء سريع + تجربة مستخدم ممتازة.</p>
+              <div class="progress">
+                <div class="progress__bar" id="progressBar"></div>
+              </div>
+              <div class="progress__meta">
+                <span>نسبة الجاهزية</span>
+                <span id="progressValue">0%</span>
+              </div>
+            </div>
+            <div class="mockup__grid">
+              <div class="mini-card">
+                <p class="mini-card__label">الزوار</p>
+                <p class="mini-card__value">12.4K</p>
+              </div>
+              <div class="mini-card">
+                <p class="mini-card__label">التحويل</p>
+                <p class="mini-card__value">4.8%</p>
+              </div>
+              <div class="mini-card">
+                <p class="mini-card__label">التقييم</p>
+                <p class="mini-card__value">4.9/5</p>
+              </div>
+              <div class="mini-card">
+                <p class="mini-card__label">السرعة</p>
+                <p class="mini-card__value">A+</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="features">
+      <div class="section-head reveal">
+        <p class="eyebrow">المميزات</p>
+        <h2>كل ما تحتاجه في صفحة واحدة</h2>
+        <p>مكونات أساسية تساعدك تعرض القيمة بوضوح وتقنع العميل بسرعة.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card reveal">
+          <div class="feature-card__icon">⚡</div>
+          <h3>سريع وخفيف</h3>
+          <p>أداء ممتاز وتحميل سريع يعطي انطباعًا احترافيًا من أول ثانية.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-card__icon">📱</div>
+          <h3>متجاوب بالكامل</h3>
+          <p>يعمل بشكل رائع على الموبايل والتابلت والكمبيوتر بدون مشاكل.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-card__icon">🎯</div>
+          <h3>مصمم للإقناع</h3>
+          <p>تنظيم المحتوى والأزرار يساعد الزائر يتخذ قرار بسرعة.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-card__icon">✨</div>
+          <h3>مظهر عصري</h3>
+          <p>ألوان جذابة وتفاصيل أنيقة تعطي إحساسًا بالفخامة والحداثة.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section showcase" id="showcase">
+      <div class="container showcase__inner">
+        <div class="showcase__content reveal">
+          <p class="eyebrow">لماذا Aurora؟</p>
+          <h2>تصميم يبدو جميلًا… ويشتغل بذكاء</h2>
+          <p>هذا المشروع مثالي كبداية لموقع شركة، خدمة شخصية، تطبيق، أو حتى صفحة منتج رقمي. يمكنك تعديل النصوص والألوان بسهولة.</p>
+          <ul class="checklist">
+            <li>هيكل واضح وسهل التعديل</li>
+            <li>كود HTML/CSS/JS بسيط ومنظم</li>
+            <li>تجربة مستخدم سلسة وحركات خفيفة</li>
+          </ul>
+        </div>
+        <div class="showcase__panel reveal">
+          <div class="panel-card">
+            <div class="panel-card__row">
+              <span>معدل الأداء</span>
+              <strong>98%</strong>
+            </div>
+            <div class="bar"><span style="width:98%"></span></div>
+            <div class="panel-card__row">
+              <span>تجربة المستخدم</span>
+              <strong>96%</strong>
+            </div>
+            <div class="bar"><span style="width:96%"></span></div>
+            <div class="panel-card__row">
+              <span>الجاهزية للإطلاق</span>
+              <strong>100%</strong>
+            </div>
+            <div class="bar"><span style="width:100%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="pricing">
+      <div class="section-head reveal">
+        <p class="eyebrow">الباقات</p>
+        <h2>اختر الخطة المناسبة</h2>
+        <p>مثال لعرض باقات بشكل بسيط وأنيق (يمكنك تعديل الأسعار والأسماء).</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card reveal">
+          <p class="price-card__name">أساسية</p>
+          <h3 class="price-card__price">$19</h3>
+          <p class="price-card__desc">مناسبة للمشاريع الصغيرة والبدايات.</p>
+          <ul>
+            <li>صفحة واحدة</li>
+            <li>تصميم متجاوب</li>
+            <li>دعم أساسي</li>
+          </ul>
+          <a href="#contact" class="btn btn--ghost btn--full">اختيار</a>
+        </article>
+        <article class="price-card price-card--featured reveal">
+          <p class="badge">الأكثر طلبًا</p>
+          <p class="price-card__name">احترافية</p>
+          <h3 class="price-card__price">$49</h3>
+          <p class="price-card__desc">أفضل خيار لإطلاق قوي وسريع.</p>
+          <ul>
+            <li>كل ميزات الأساسية</li>
+            <li>تحسينات ظهور أفضل</li>
+            <li>تخصيص أسرع</li>
+          </ul>
+          <a href="#contact" class="btn btn--full">ابدأ الآن</a>
+        </article>
+        <article class="price-card reveal">
+          <p class="price-card__name">أعمال</p>
+          <h3 class="price-card__price">$99</h3>
+          <p class="price-card__desc">للشركات التي تريد حضورًا أقوى.</p>
+          <ul>
+            <li>تخصيص كامل</li>
+            <li>أقسام إضافية</li>
+            <li>أولوية في الدعم</li>
+          </ul>
+          <a href="#contact" class="btn btn--ghost btn--full">تواصل معنا</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="contact-card reveal">
+        <div>
+          <p class="eyebrow">ابدأ الآن</p>
+          <h2>جاهز تطلق صفحتك؟</h2>
+          <p>اترك بريدك وسنرسل لك رسالة تأكيد تجريبية (واجهة فقط بدون باك إند).</p>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <label class="sr-only" for="email">البريد الإلكتروني</label>
+          <input id="email" type="email" placeholder="اكتب بريدك الإلكتروني" />
+          <button type="submit" class="btn">إرسال</button>
+          <p class="form-note" id="formNote">لن نرسل لك أي رسائل مزعجة.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Aurora. جميع الحقوق محفوظة.</p>
+      <a href="#home" class="back-link">العودة للأعلى ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
